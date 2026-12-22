@@ -11,20 +11,20 @@ publication date, and source URLs with each passage if you split the notes furth
 | [CQ_merged_10.txt](CQ_merged_10.txt) | #1348–#1366, August–December 2024 |
 | [CQ_merged_11.txt](CQ_merged_11.txt) | #1367–#1417, 2025 |
 | [CQ_merged_12.txt](CQ_merged_12.txt) | #1418–#1463, January–November 2026 |
-| [CQ_merged_13.txt](CQ_merged_13.txt) | #1464–#1467, November–December 2026 (official notes linked; original overview only) |
+| [CQ_merged_13.txt](CQ_merged_13.txt) | #1464–#1468, November–December 2026 (official notes linked; original overview only) |
 
 The publication dates come from the [Christian Questions podcast archive](https://christianquestions.com/podcast-archive/).
-The collection's episode listings are updated through December 14, 2026.
+The collection's episode listings are updated through December 21, 2026.
 Earlier added notes and five recovered legacy episodes include direct Rewind PDF
 links. Use those PDFs for original graphics, tables, layout, and for checking
 marked OCR pages. The older volumes may retain irregularities from the original
 text extraction.
 
-Entries #1464–#1467 include source links and original overviews. Their copyrighted
-show-notes text is not reproduced without permission. The PDF URLs for #1465–#1467 are
-published in syndicated episode descriptions. Direct PDF retrieval for all four
-entries was unavailable during the December 15, 2026 recheck; the links remain
-recorded for subsequent verification. The official episode transcript for #1467
+Entries #1464–#1468 include source links and original overviews. Their copyrighted
+show-notes text is not reproduced without permission. The PDF URLs for #1465–#1468 are
+published in syndicated episode descriptions. Direct PDF retrieval for all five
+entries was unavailable during the December 22, 2026 recheck; the links remain
+recorded for subsequent verification. The official episode transcript for #1468
 was accessible.
 
 Rewind show notes © Christian Questions.
